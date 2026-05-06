@@ -1,8 +1,8 @@
 # This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 name: django-ldap-academia-ou-manager
 releaseDate: '2019-02-19'
 softwareVersion: v0.8.2
@@ -23,16 +23,13 @@ maintenance:
 legal:
   license: BSD-2-Clause
 localisation:
-  localisationReady: no
+  localisationReady: false
   availableLanguages:
     - it
-it:
-  countryExtensionVersion: '0.2'
-  riuso:
-    codiceIPA: unical
+organisation:
+  uri: 'urn:x-italian-pa:unical'
 description:
   it:
-    genericName: Django admin LDAP manager for Acade
     shortDescription: Django admin LDAP manager for Academia OU
     longDescription: >
       ## **Django admin LDAP manager for Academia OU**
